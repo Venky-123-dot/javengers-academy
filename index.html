@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javengers Academy - Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Login Page -->
+    <div id="loginPage" class="page active">
+        <div class="login-container">
+            <div class="login-left">
+                <div class="logo-section">
+                    <h1 class="logo">⚡ JAVENGERS ACADEMY</h1>
+                    <p class="tagline">Assemble Your Skills, Code Your Destiny</p>
+                </div>
+                
+                <div class="login-form">
+                    <h2>Access Control Panel</h2>
+                    <form id="loginForm">
+                        <div class="input-group">
+                            <i class="fas fa-user"></i>
+                            <input type="text" id="username" placeholder="Student ID" required>
+                        </div>
+                        <div class="input-group">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="password" placeholder="Password" required>
+                        </div>
+                        <div class="captcha-group">
+                            <div class="captcha-box">
+                                <span id="captchaText">5 + 3 = ?</span>
+                                <button type="button" id="refreshCaptcha">🔄</button>
+                            </div>
+                            <input type="text" id="captchaInput" placeholder="Enter answer" required>
+                        </div>
+                        <button type="submit" class="continue-btn">
+                            <span>CONTINUE</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="login-right">
+                <div class="quotes-section">
+                    <div class="quote-box">
+                        <i class="fas fa-quote-left"></i>
+                        <p id="rotatingQuote">Assignments won't kill you… but the deadline might send Thanos.</p>
+                        <div class="quote-author">- Javengers Wisdom</div>
+                    </div>
+                </div>
+                
+                <div class="student-slider">
+                    <div class="slider-container">
+                        <div class="slide active">
+                            <div class="student-card">
+                                <div class="student-avatar">👨‍💻</div>
+                                <h3>Iron Dev</h3>
+                                <p>Full Stack Hero</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="student-card">
+                                <div class="student-avatar">👩‍💻</div>
+                                <h3>Code Widow</h3>
+                                <p>Bug Assassin</p>
+                            </div>
+                        </div>
+                        <div class="slide">
+                            <div class="student-card">
+                                <div class="student-avatar">🦸‍♂️</div>
+                                <h3>Captain Java</h3>
+                                <p>OOP Guardian</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="slider-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Page -->
+    <div id="dashboardPage" class="page">
+        <nav class="navbar">
+            <div class="nav-left">
+                <h1 class="nav-logo">⚡ JAVENGERS ACADEMY</h1>
+            </div>
+            <div class="nav-right">
+                <div class="user-info">
+                    <span class="user-name">Welcome, Hero!</span>
+                    <div class="user-avatar">🦸‍♂️</div>
+                </div>
+            </div>
+        </nav>
+
+        <div class="dashboard-container">
+            <aside class="sidebar">
+                <div class="sidebar-menu">
+                    <div class="menu-item active" data-section="overview">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <span>Overview</span>
+                    </div>
+                    <div class="menu-item" data-section="assignments">
+                        <i class="fas fa-tasks"></i>
+                        <span>Assignments</span>
+                    </div>
+                    <div class="menu-item" data-section="tests">
+                        <i class="fas fa-clipboard-check"></i>
+                        <span>Tests</span>
+                    </div>
+                    <div class="menu-item" data-section="courses">
+                        <i class="fas fa-book-open"></i>
+                        <span>Courses</span>
+                    </div>
+                    <div class="menu-item" data-section="books">
+                        <i class="fas fa-books"></i>
+                        <span>Books</span>
+                    </div>
+                    <div class="menu-item" data-section="profile">
+                        <i class="fas fa-user-circle"></i>
+                        <span>Profile</span>
+                    </div>
+                    <div class="menu-item" data-section="placements">
+                        <i class="fas fa-briefcase"></i>
+                        <span>Placements</span>
+                    </div>
+                    <div class="menu-item" data-section="help">
+                        <i class="fas fa-question-circle"></i>
+                        <span>Help</span>
+                    </div>
+                    <div class="menu-item" data-section="ai-chat">
+                        <i class="fas fa-robot"></i>
+                        <span>AI Chat</span>
+                    </div>
+                </div>
+            </aside>
+
+            <main class="main-content">
+                <!-- Overview Section -->
+                <div id="overview" class="content-section active">
+                    <div class="section-header">
+                        <h2>Mission Control Dashboard</h2>
+                        <p>Your superhero journey starts here</p>
+                    </div>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">📚</div>
+                            <div class="stat-info">
+                                <h3>8</h3>
+                                <p>Active Courses</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">✅</div>
+                            <div class="stat-info">
+                                <h3>12</h3>
+                                <p>Completed Tasks</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">🏆</div>
+                            <div class="stat-info">
+                                <h3>95%</h3>
+                                <p>Success Rate</p>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">⚡</div>
+                            <div class="stat-info">
+                                <h3>Level 7</h3>
+                                <p>Hero Rank</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Assignments Section -->
+                <div id="assignments" class="content-section">
+                    <div class="section-header">
+                        <h2>Mission Assignments</h2>
+                        <p>Your coding quests await</p>
+                    </div>
+                    <div class="assignments-list">
+                        <div class="assignment-card urgent">
+                            <div class="assignment-header">
+                                <h3>Java OOP Project</h3>
+                                <span class="deadline">Due: Tomorrow</span>
+                            </div>
+                            <p>Create a superhero management system using inheritance and polymorphism</p>
+                            <div class="assignment-footer">
+                                <span class="difficulty">⚡⚡⚡</span>
+                                <button class="btn-submit">Submit</button>
+                            </div>
+                        </div>
+                        <div class="assignment-card">
+                            <div class="assignment-header">
+                                <h3>Python Data Structures</h3>
+                                <span class="deadline">Due: 3 days</span>
+                            </div>
+                            <p>Implement Avengers team formation using graphs and trees</p>
+                            <div class="assignment-footer">
+                                <span class="difficulty">⚡⚡</span>
+                                <button class="btn-submit">Submit</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tests Section -->
+                <div id="tests" class="content-section">
+                    <div class="section-header">
+                        <h2>Hero Trials</h2>
+                        <p>Prove your coding powers</p>
+                    </div>
+                    <div class="tests-grid">
+                        <div class="test-card">
+                            <h3>Java Fundamentals</h3>
+                            <p>Test your basic Java knowledge</p>
+                            <div class="test-info">
+                                <span>⏱️ 60 mins</span>
+                                <span>📝 50 questions</span>
+                            </div>
+                            <button class="btn-start">Start Test</button>
+                        </div>
+                        <div class="test-card">
+                            <h3>Python Mastery</h3>
+                            <p>Advanced Python concepts</p>
+                            <div class="test-info">
+                                <span>⏱️ 90 mins</span>
+                                <span>📝 40 questions</span>
+                            </div>
+                            <button class="btn-start">Start Test</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Courses Section -->
+                <div id="courses" class="content-section">
+                    <div class="section-header">
+                        <h2>Training Modules</h2>
+                        <p>Master your superpowers</p>
+                    </div>
+                    <div class="courses-grid">
+                        <div class="course-card">
+                            <div class="course-icon">☕</div>
+                            <h3>Java Mastery</h3>
+                            <p>From zero to hero in Java programming</p>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 75%"></div>
+                            </div>
+                            <span class="progress-text">75% Complete</span>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-icon">🐍</div>
+                            <h3>Python Power</h3>
+                            <p>Unleash the power of Python</p>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 60%"></div>
+                            </div>
+                            <span class="progress-text">60% Complete</span>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-icon">🌐</div>
+                            <h3>Web Development</h3>
+                            <p>Build amazing web applications</p>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 40%"></div>
+                            </div>
+                            <span class="progress-text">40% Complete</span>
+                        </div>
+                        <div class="course-card">
+                            <div class="course-icon">🗄️</div>
+                            <h3>Database Design</h3>
+                            <p>Master data storage and retrieval</p>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 30%"></div>
+                            </div>
+                            <span class="progress-text">30% Complete</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Books Section -->
+                <div id="books" class="content-section">
+                    <div class="section-header">
+                        <h2>Knowledge Arsenal</h2>
+                        <p>Your digital library of power</p>
+                    </div>
+                    <div class="books-grid">
+                        <div class="book-card">
+                            <div class="book-cover">📖</div>
+                            <h3>Clean Code</h3>
+                            <p>By Robert C. Martin</p>
+                            <button class="btn-read">Read Now</button>
+                        </div>
+                        <div class="book-card">
+                            <div class="book-cover">📚</div>
+                            <h3>Design Patterns</h3>
+                            <p>Gang of Four</p>
+                            <button class="btn-read">Read Now</button>
+                        </div>
+                        <div class="book-card">
+                            <div class="book-cover">📘</div>
+                            <h3>Java: The Complete Reference</h3>
+                            <p>Herbert Schildt</p>
+                            <button class="btn-read">Read Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile Section -->
+                <div id="profile" class="content-section">
+                    <div class="section-header">
+                        <h2>Hero Profile</h2>
+                        <p>Your superhero identity</p>
+                    </div>
+                    <div class="profile-container">
+                        <div class="profile-card">
+                            <div class="profile-avatar">🦸‍♂️</div>
+                            <h3>Captain Code</h3>
+                            <p>Student ID: JAV2024001</p>
+                            <div class="profile-stats">
+                                <div class="stat">
+                                    <span class="label">Level:</span>
+                                    <span class="value">7</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="label">XP:</span>
+                                    <span class="value">2,450</span>
+                                </div>
+                                <div class="stat">
+                                    <span class="label">Rank:</span>
+                                    <span class="value">Hero</span>
+                                </div>
+                            </div>
+                            <button id="logoutBtn" class="btn-logout">
+                                <i class="fas fa-sign-out-alt"></i>
+                                Logout
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Placements Section -->
+                <div id="placements" class="content-section">
+                    <div class="section-header">
+                        <h2>Hero Success Stories</h2>
+                        <p>Where legends are made</p>
+                    </div>
+                    <div class="success-slider">
+                        <div class="success-story active">
+                            <div class="story-card">
+                                <div class="student-photo">👨‍💻</div>
+                                <h3>Tony Stark</h3>
+                                <p class="company">Placed at: Stark Industries</p>
+                                <p class="package">Package: ₹25 LPA</p>
+                                <p class="quote">"Javengers Academy taught me to code like a superhero!"</p>
+                            </div>
+                        </div>
+                        <div class="success-story">
+                            <div class="story-card">
+                                <div class="student-photo">👩‍💻</div>
+                                <h3>Natasha Romanoff</h3>
+                                <p class="company">Placed at: SHIELD Tech</p>
+                                <p class="package">Package: ₹30 LPA</p>
+                                <p class="quote">"From zero to hero in just 6 months!"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Help Section -->
+                <div id="help" class="content-section">
+                    <div class="section-header">
+                        <h2>Hero Support</h2>
+                        <p>We're here to help you succeed</p>
+                    </div>
+                    <div class="help-grid">
+                        <div class="help-card">
+                            <i class="fas fa-question-circle"></i>
+                            <h3>FAQ</h3>
+                            <p>Find answers to common questions</p>
+                        </div>
+                        <div class="help-card">
+                            <i class="fas fa-headset"></i>
+                            <h3>Live Support</h3>
+                            <p>Chat with our support team</p>
+                        </div>
+                        <div class="help-card">
+                            <i class="fas fa-book"></i>
+                            <h3>Documentation</h3>
+                            <p>Complete guide to using the portal</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI Chat Section -->
+                <div id="ai-chat" class="content-section">
+                    <div class="section-header">
+                        <h2>JARVIS Assistant</h2>
+                        <p>Your AI coding companion</p>
+                    </div>
+                    <div class="chat-container">
+                        <div class="chat-messages" id="chatMessages">
+                            <div class="message ai-message">
+                                <div class="message-avatar">🤖</div>
+                                <div class="message-content">
+                                    <p>Hello! I'm JARVIS, your AI assistant. How can I help you with your coding journey today?</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="chat-input">
+                            <input type="text" id="chatInput" placeholder="Ask JARVIS anything...">
+                            <button id="sendMessage">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
